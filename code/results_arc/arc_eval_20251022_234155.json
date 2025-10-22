@@ -1,0 +1,110 @@
+{
+  "overall_avg_metrics": {
+    "accuracy": 0.38999999999999996
+  },
+  "trial_avg_scores": [
+    {
+      "accuracy": 0.4
+    },
+    {
+      "accuracy": 0.4
+    },
+    {
+      "accuracy": 0.35
+    },
+    {
+      "accuracy": 0.4
+    },
+    {
+      "accuracy": 0.4
+    }
+  ],
+  "sample_stats": {
+    "0": {
+      "mean_acc": 0.0,
+      "std_acc": 0.0
+    },
+    "1": {
+      "mean_acc": 0.4,
+      "std_acc": 0.48989794855663565
+    },
+    "2": {
+      "mean_acc": 0.0,
+      "std_acc": 0.0
+    },
+    "3": {
+      "mean_acc": 0.2,
+      "std_acc": 0.4
+    },
+    "4": {
+      "mean_acc": 0.4,
+      "std_acc": 0.48989794855663565
+    },
+    "5": {
+      "mean_acc": 0.6,
+      "std_acc": 0.48989794855663565
+    },
+    "6": {
+      "mean_acc": 0.8,
+      "std_acc": 0.4000000000000001
+    },
+    "7": {
+      "mean_acc": 0.2,
+      "std_acc": 0.4
+    },
+    "8": {
+      "mean_acc": 0.2,
+      "std_acc": 0.4
+    },
+    "9": {
+      "mean_acc": 0.2,
+      "std_acc": 0.4000000000000001
+    },
+    "10": {
+      "mean_acc": 0.0,
+      "std_acc": 0.0
+    },
+    "11": {
+      "mean_acc": 0.6,
+      "std_acc": 0.48989794855663565
+    },
+    "12": {
+      "mean_acc": 0.6,
+      "std_acc": 0.48989794855663565
+    },
+    "13": {
+      "mean_acc": 0.8,
+      "std_acc": 0.4000000000000001
+    },
+    "14": {
+      "mean_acc": 0.6,
+      "std_acc": 0.48989794855663565
+    },
+    "15": {
+      "mean_acc": 0.8,
+      "std_acc": 0.4
+    },
+    "16": {
+      "mean_acc": 0.4,
+      "std_acc": 0.48989794855663565
+    },
+    "17": {
+      "mean_acc": 0.6,
+      "std_acc": 0.48989794855663565
+    },
+    "18": {
+      "mean_acc": 0.4,
+      "std_acc": 0.48989794855663565
+    },
+    "19": {
+      "mean_acc": 0.0,
+      "std_acc": 0.0
+    }
+  },
+  "num_trials": 5,
+  "num_samples": 20,
+  "metric": "exact_match_accuracy",
+  "model": "deepseek-chat",
+  "temperature": 1.0,
+  "result_dir": "results_arc"
+}

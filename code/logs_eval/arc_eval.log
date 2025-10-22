@@ -1,0 +1,418 @@
+2025-10-22 23:41:13,639 - INFO - 日志系统初始化完成
+2025-10-22 23:41:25,489 - INFO - 日志系统初始化完成
+2025-10-22 23:41:25,491 - INFO - 
+===== 开始 ARC 评估 ======
+2025-10-22 23:41:25,563 - INFO - 开始第 1/5 次评估
+2025-10-22 23:41:25,851 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,864 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,869 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,870 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,871 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,871 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,874 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,875 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,884 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,885 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,885 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,886 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,887 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,887 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,888 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,888 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,890 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,891 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,899 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:25,902 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:27,693 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[2, 3], [2, 3]] </grid>
+2025-10-22 23:41:27,693 - INFO - 样本 11 (Trial 1): ACC = 0.0
+2025-10-22 23:41:28,113 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 3, 4], [7, 0, 1], [7, 0, 1]] </grid>
+2025-10-22 23:41:28,113 - INFO - 样本 14 (Trial 1): ACC = 1.0
+2025-10-22 23:41:28,114 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 0, 3], [0, 0, 3], [3, 3, 0]] </grid>
+2025-10-22 23:41:28,114 - INFO - 样本 12 (Trial 1): ACC = 0.0
+2025-10-22 23:41:28,165 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[2, 2, 2], [0, 2, 2], [2, 0, 2]] </grid>
+2025-10-22 23:41:28,165 - INFO - 样本 7 (Trial 1): ACC = 0.0
+2025-10-22 23:41:28,176 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 3, 2], [3, 3, 2], [2, 2, 3]] </grid>
+2025-10-22 23:41:28,176 - INFO - 样本 5 (Trial 1): ACC = 0.0
+2025-10-22 23:41:28,189 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 2, 0], [0, 0, 0], [0, 2, 0]] </grid>
+2025-10-22 23:41:28,189 - INFO - 样本 6 (Trial 1): ACC = 0.0
+2025-10-22 23:41:29,567 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[4, 4, 9, 9], [4, 4, 4, 4], [4, 4, 9, 9], [4, 4, 9, 9], [4, 4, 4, 4], [4, 4, 9, 9]] </grid>
+2025-10-22 23:41:29,568 - INFO - 样本 8 (Trial 1): ACC = 1.0
+2025-10-22 23:41:29,621 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[8, 7, 7, 7, 8], [2, 9, 7, 9, 9], [7, 7, 7, 7, 7], [9, 8, 7, 8, 9], [4, 2, 7, 2, 8]] </grid>
+2025-10-22 23:41:29,622 - INFO - 样本 9 (Trial 1): ACC = 0.0
+2025-10-22 23:41:29,625 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 2, 0, 0, 0], [0, 2, 0, 4, 0], [5, 2, 6, 4, 3]] </grid>
+2025-10-22 23:41:29,625 - INFO - 样本 3 (Trial 1): ACC = 0.0
+2025-10-22 23:41:29,660 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[1, 8, 3, 2], [1, 8, 3, 0], [1, 8, 0, 0], [1, 8, 0, 0], [1, 0, 0, 0], [1, 0, 0, 0]] </grid>
+2025-10-22 23:41:29,660 - INFO - 样本 19 (Trial 1): ACC = 0.0
+2025-10-22 23:41:29,868 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[1, 1, 1], [0, 2, 0], [0, 2, 0], [1, 1, 1], [0, 2, 0], [0, 2, 0], [1, 1, 1], [0, 2, 0], [0, 2, 0]] </grid>
+2025-10-22 23:41:29,869 - INFO - 样本 1 (Trial 1): ACC = 0.0
+2025-10-22 23:41:29,994 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 5, 0, 5], [5, 5, 1, 5, 1]] </grid>
+2025-10-22 23:41:29,994 - INFO - 样本 13 (Trial 1): ACC = 1.0
+2025-10-22 23:41:30,726 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 1, 2, 0, 0], [0, 0, 2, 1, 0, 0], [1, 2, 1, 2, 1, 2], [2, 1, 2, 1, 2, 1]] </grid>
+2025-10-22 23:41:30,726 - INFO - 样本 18 (Trial 1): ACC = 1.0
+2025-10-22 23:41:30,732 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 3, 0, 0, 0], [0, 0, 0, 3, 0, 0], [0, 4, 9, 0, 3, 0], [0, 0, 4, 9, 0, 3], [0, 0, 0, 4, 9, 0], [0, 0, 0, 0, 4, 9]] </grid>
+2025-10-22 23:41:30,733 - INFO - 样本 2 (Trial 1): ACC = 1.0
+2025-10-22 23:41:30,734 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[1, 1, 0, 0, 1, 1], [0, 3, 2, 2, 3, 0], [3, 3, 0, 0, 3, 3], [3, 3, 0, 0, 3, 3], [0, 3, 2, 2, 3, 0], [1, 1, 0, 0, 1, 1]] </grid>
+2025-10-22 23:41:30,734 - INFO - 样本 4 (Trial 1): ACC = 1.0
+2025-10-22 23:41:30,747 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[5, 0, 3, 0, 2, 2], [0, 5, 3, 0, 0, 0], [0, 0, 5, 0, 8, 6], [0, 0, 0, 5, 8, 0], [0, 0, 0, 0, 5, 0], [0, 0, 0, 0, 0, 5]] </grid>
+2025-10-22 23:41:30,747 - INFO - 样本 15 (Trial 1): ACC = 1.0
+2025-10-22 23:41:30,779 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 8, 0, 0], [0, 0, 0, 8, 0, 0], [0, 0, 0, 8, 0, 0], [0, 0, 0, 8, 0, 0], [2, 2, 2, 4, 2, 2], [0, 0, 0, 8, 0, 0]] </grid>
+2025-10-22 23:41:30,780 - INFO - 样本 0 (Trial 1): ACC = 1.0
+2025-10-22 23:41:30,828 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 0, 0, 3], [0, 3, 3, 0], [3, 0, 0, 3], [3, 0, 0, 3], [0, 3, 3, 0], [3, 0, 0, 3], [3, 0, 0, 3], [0, 3, 3, 0], [3, 0, 0, 3]] </grid>
+2025-10-22 23:41:30,828 - INFO - 样本 17 (Trial 1): ACC = 0.0
+2025-10-22 23:41:30,872 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[2, 5, 0, 0, 2, 2], [2, 5, 1, 1, 5, 5], [3, 1, 1, 1, 1, 3], [3, 1, 1, 1, 1, 3], [5, 5, 1, 1, 5, 2], [2, 2, 0, 0, 5, 2]] </grid>
+2025-10-22 23:41:30,873 - INFO - 样本 10 (Trial 1): ACC = 0.0
+2025-10-22 23:41:31,699 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[4, 7, 6, 7, 7, 7, 5], [6, 6, 6, 7, 7, 7, 7], [7, 7, 6, 7, 7, 7, 7], [7, 7, 7, 7, 6, 6, 7], [7, 7, 7, 7, 6, 6, 7], [6, 6, 6, 7, 7, 7, 7], [7, 6, 7, 7, 7, 7, 7]] </grid>
+2025-10-22 23:41:31,699 - INFO - 样本 16 (Trial 1): ACC = 0.0
+2025-10-22 23:41:31,700 - INFO - Trial 1 平均准确率: 0.4000
+2025-10-22 23:41:31,700 - INFO - 开始第 2/5 次评估
+2025-10-22 23:41:31,814 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,827 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,828 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,844 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,845 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,845 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,846 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,846 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,847 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,847 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,847 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,848 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,849 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,849 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,849 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,849 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,850 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,851 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,858 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:31,884 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:33,456 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[1, 2], [2, 3]] </grid>
+2025-10-22 23:41:33,456 - INFO - 样本 11 (Trial 2): ACC = 0.0
+2025-10-22 23:41:33,728 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[2, 2, 2], [0, 2, 2], [2, 0, 2]] </grid>
+2025-10-22 23:41:33,729 - INFO - 样本 7 (Trial 2): ACC = 0.0
+2025-10-22 23:41:33,915 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 2, 0], [2, 0, 0], [0, 0, 0]] </grid>
+2025-10-22 23:41:33,915 - INFO - 样本 6 (Trial 2): ACC = 0.0
+2025-10-22 23:41:33,924 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 3, 2], [3, 3, 2], [2, 2, 3]] </grid>
+2025-10-22 23:41:33,924 - INFO - 样本 5 (Trial 2): ACC = 0.0
+2025-10-22 23:41:34,123 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 3, 4], [7, 0, 1], [7, 0, 1]] </grid>
+2025-10-22 23:41:34,123 - INFO - 样本 14 (Trial 2): ACC = 1.0
+2025-10-22 23:41:34,284 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[4, 0, 4], [0, 0, 4], [4, 4, 0]] </grid>
+2025-10-22 23:41:34,285 - INFO - 样本 12 (Trial 2): ACC = 1.0
+2025-10-22 23:41:35,219 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 2, 0, 0, 0], [5, 2, 6, 4, 3]] </grid>
+2025-10-22 23:41:35,219 - INFO - 样本 3 (Trial 2): ACC = 0.0
+2025-10-22 23:41:35,261 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[8, 7, 7, 7, 8], [2, 9, 7, 9, 9], [7, 7, 7, 7, 7], [9, 8, 7, 8, 9], [4, 2, 7, 2, 8]] </grid>
+2025-10-22 23:41:35,261 - INFO - 样本 9 (Trial 2): ACC = 0.0
+2025-10-22 23:41:35,275 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[1, 8, 3, 4, 2], [1, 8, 3, 4, 0], [1, 8, 3, 0, 0], [1, 8, 0, 0, 0], [1, 0, 0, 0, 0]] </grid>
+2025-10-22 23:41:35,276 - INFO - 样本 19 (Trial 2): ACC = 0.0
+2025-10-22 23:41:35,295 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid>[[4, 4, 9, 9], [4, 4, 4, 4], [4, 4, 9, 9], [4, 4, 9, 9], [4, 4, 4, 4], [4, 4, 9, 9]]</grid>
+2025-10-22 23:41:35,295 - INFO - 样本 8 (Trial 2): ACC = 1.0
+2025-10-22 23:41:35,471 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid>[[1, 2, 1], [0, 2, 0], [0, 2, 0], [1, 2, 1], [0, 2, 0], [0, 2, 0], [1, 2, 1], [0, 2, 0], [0, 2, 0]]</grid>
+2025-10-22 23:41:35,472 - INFO - 样本 1 (Trial 2): ACC = 0.0
+2025-10-22 23:41:35,674 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 5, 0, 5], [5, 5, 1, 5, 1]] </grid>
+2025-10-22 23:41:35,674 - INFO - 样本 13 (Trial 2): ACC = 1.0
+2025-10-22 23:41:36,351 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 0, 0, 3], [0, 3, 3, 0], [3, 0, 0, 3], [3, 0, 0, 3], [0, 3, 3, 0], [3, 0, 0, 3], [3, 0, 0, 3], [0, 3, 3, 0], [3, 0, 0, 3]] </grid>
+2025-10-22 23:41:36,351 - INFO - 样本 17 (Trial 2): ACC = 0.0
+2025-10-22 23:41:36,450 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[2, 5, 0, 0, 2, 2], [2, 5, 1, 1, 5, 5], [3, 1, 1, 1, 1, 3], [3, 1, 1, 1, 1, 3], [5, 5, 1, 1, 5, 2], [2, 2, 0, 0, 5, 2]] </grid>
+2025-10-22 23:41:36,451 - INFO - 样本 10 (Trial 2): ACC = 0.0
+2025-10-22 23:41:36,566 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[5, 0, 3, 0, 2, 2], [0, 5, 3, 0, 0, 0], [0, 0, 5, 0, 8, 6], [0, 0, 0, 5, 8, 0], [0, 0, 0, 0, 5, 0], [0, 0, 0, 0, 0, 5]] </grid>
+2025-10-22 23:41:36,567 - INFO - 样本 15 (Trial 2): ACC = 1.0
+2025-10-22 23:41:36,731 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 3, 0, 0, 0], [0, 0, 0, 3, 0, 0], [0, 4, 9, 0, 3, 0], [0, 0, 4, 9, 0, 3], [0, 0, 0, 4, 9, 0], [0, 0, 0, 0, 4, 9]] </grid>
+2025-10-22 23:41:36,731 - INFO - 样本 2 (Trial 2): ACC = 1.0
+2025-10-22 23:41:36,765 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 1, 2, 0, 0], [0, 0, 2, 1, 0, 0], [1, 2, 1, 2, 1, 2], [2, 1, 2, 1, 2, 1]] </grid>
+2025-10-22 23:41:36,766 - INFO - 样本 18 (Trial 2): ACC = 1.0
+2025-10-22 23:41:36,768 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[1, 1, 0, 0, 1, 1], [0, 3, 2, 2, 3, 0], [3, 3, 0, 0, 3, 3], [3, 3, 0, 0, 3, 3], [0, 3, 2, 2, 3, 0], [1, 1, 0, 0, 1, 1]] </grid>
+2025-10-22 23:41:36,769 - INFO - 样本 4 (Trial 2): ACC = 1.0
+2025-10-22 23:41:36,899 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 8, 0, 0], [0, 0, 0, 8, 0, 0], [0, 0, 0, 8, 0, 0], [2, 2, 2, 4, 2, 2], [0, 0, 0, 8, 0, 0], [0, 0, 0, 8, 0, 0]] </grid>
+2025-10-22 23:41:36,900 - INFO - 样本 0 (Trial 2): ACC = 0.0
+2025-10-22 23:41:37,566 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[4, 7, 6, 7, 7, 7, 5], [6, 6, 6, 7, 7, 7, 7], [7, 7, 6, 7, 7, 7, 7], [7, 7, 7, 7, 1, 1, 7], [7, 7, 7, 7, 1, 1, 7], [6, 6, 8, 7, 7, 7, 7], [7, 6, 7, 7, 7, 7, 7]] </grid>
+2025-10-22 23:41:37,566 - INFO - 样本 16 (Trial 2): ACC = 0.0
+2025-10-22 23:41:37,567 - INFO - Trial 2 平均准确率: 0.4000
+2025-10-22 23:41:37,567 - INFO - 开始第 3/5 次评估
+2025-10-22 23:41:37,685 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,686 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,686 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,687 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,687 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,687 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,687 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,695 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,696 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,700 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,700 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,701 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,701 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,706 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,708 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,710 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,727 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,728 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,764 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:37,807 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:39,244 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[1, 1, 2], [1, 2, 3]] </grid>
+2025-10-22 23:41:39,244 - INFO - 样本 11 (Trial 3): ACC = 0.0
+2025-10-22 23:41:39,378 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 3, 4], [7, 0, 1], [7, 0, 1]] </grid>
+2025-10-22 23:41:39,378 - INFO - 样本 14 (Trial 3): ACC = 1.0
+2025-10-22 23:41:39,449 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 0, 3], [0, 0, 3], [3, 3, 0]] </grid>
+2025-10-22 23:41:39,449 - INFO - 样本 12 (Trial 3): ACC = 0.0
+2025-10-22 23:41:39,516 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 2, 0], [2, 0, 0], [0, 0, 0]] </grid>
+2025-10-22 23:41:39,516 - INFO - 样本 6 (Trial 3): ACC = 0.0
+2025-10-22 23:41:39,606 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[2, 2, 2], [0, 2, 2], [2, 0, 2]] </grid>
+2025-10-22 23:41:39,607 - INFO - 样本 7 (Trial 3): ACC = 0.0
+2025-10-22 23:41:39,863 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 3, 2], [3, 3, 2], [2, 2, 3]] </grid>
+2025-10-22 23:41:39,863 - INFO - 样本 5 (Trial 3): ACC = 0.0
+2025-10-22 23:41:41,109 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 5, 0, 5], [5, 5, 1, 5, 1]] </grid>
+2025-10-22 23:41:41,110 - INFO - 样本 13 (Trial 3): ACC = 1.0
+2025-10-22 23:41:41,488 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 2, 0, 0, 0], [5, 2, 6, 4, 3]] </grid>
+2025-10-22 23:41:41,488 - INFO - 样本 3 (Trial 3): ACC = 0.0
+2025-10-22 23:41:41,495 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[8, 7, 7, 7, 8], [2, 9, 7, 9, 9], [7, 7, 7, 7, 7], [9, 8, 7, 8, 9], [4, 2, 7, 2, 8]] </grid>
+2025-10-22 23:41:41,495 - INFO - 样本 9 (Trial 3): ACC = 0.0
+2025-10-22 23:41:41,592 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid>[[1, 1, 1], [0, 2, 0], [0, 2, 0], [1, 1, 1], [0, 2, 0], [0, 2, 0], [1, 1, 1], [0, 2, 0], [0, 2, 0]]</grid>
+2025-10-22 23:41:41,593 - INFO - 样本 1 (Trial 3): ACC = 0.0
+2025-10-22 23:41:41,624 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[1, 8, 3, 2], [1, 8, 3, 0], [1, 8, 0, 0], [1, 8, 0, 0], [1, 0, 0, 0], [1, 0, 0, 0]] </grid>
+2025-10-22 23:41:41,624 - INFO - 样本 19 (Trial 3): ACC = 0.0
+2025-10-22 23:41:41,776 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid>[[4, 4, 9, 9], [4, 4, 4, 4], [4, 4, 9, 9], [4, 4, 9, 9], [4, 4, 4, 4], [4, 4, 9, 9]]</grid>
+2025-10-22 23:41:41,777 - INFO - 样本 8 (Trial 3): ACC = 1.0
+2025-10-22 23:41:42,105 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[5, 0, 3, 0, 2, 2], [0, 5, 3, 0, 0, 0], [0, 0, 5, 0, 8, 6], [0, 0, 0, 5, 8, 0], [0, 0, 0, 0, 5, 0], [0, 0, 0, 0, 0, 5]] </grid>
+2025-10-22 23:41:42,106 - INFO - 样本 15 (Trial 3): ACC = 1.0
+2025-10-22 23:41:42,138 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 3, 0, 0, 0], [0, 0, 0, 3, 0, 0], [0, 4, 9, 0, 3, 0], [0, 0, 4, 9, 0, 3], [0, 0, 0, 4, 9, 0], [0, 0, 0, 0, 4, 9]] </grid>
+2025-10-22 23:41:42,139 - INFO - 样本 2 (Trial 3): ACC = 1.0
+2025-10-22 23:41:42,150 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[1, 1, 0, 0, 1, 1], [0, 3, 2, 2, 3, 0], [3, 3, 0, 0, 3, 3], [3, 3, 0, 0, 3, 3], [0, 3, 2, 2, 3, 0], [1, 1, 0, 0, 1, 1]] </grid>
+2025-10-22 23:41:42,151 - INFO - 样本 4 (Trial 3): ACC = 1.0
+2025-10-22 23:41:42,188 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 1, 2, 0, 0], [0, 0, 2, 1, 0, 0], [1, 2, 1, 2, 1, 2], [2, 1, 2, 1, 2, 1]] </grid>
+2025-10-22 23:41:42,190 - INFO - 样本 18 (Trial 3): ACC = 1.0
+2025-10-22 23:41:42,289 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 0, 0, 3], [0, 3, 3, 0], [3, 0, 0, 3], [3, 0, 0, 3], [0, 3, 3, 0], [3, 0, 0, 3], [3, 0, 0, 3], [0, 3, 3, 0], [3, 0, 0, 3]] </grid>
+2025-10-22 23:41:42,289 - INFO - 样本 17 (Trial 3): ACC = 0.0
+2025-10-22 23:41:42,541 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[2, 5, 0, 0, 2, 2], [2, 5, 1, 1, 5, 5], [3, 1, 1, 1, 1, 3], [3, 1, 1, 1, 1, 3], [5, 5, 1, 1, 5, 2], [2, 2, 0, 0, 5, 2]] </grid>
+2025-10-22 23:41:42,542 - INFO - 样本 10 (Trial 3): ACC = 0.0
+2025-10-22 23:41:42,701 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 8, 0, 0], [0, 0, 0, 8, 0, 0], [0, 0, 0, 8, 0, 0], [2, 2, 2, 4, 2, 2], [0, 0, 0, 8, 0, 0], [0, 0, 0, 8, 0, 0]] </grid>
+2025-10-22 23:41:42,702 - INFO - 样本 0 (Trial 3): ACC = 0.0
+2025-10-22 23:41:43,427 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[4, 7, 6, 7, 7, 7, 5], [6, 6, 6, 7, 7, 7, 7], [7, 7, 6, 7, 7, 7, 7], [7, 7, 7, 7, 1, 1, 7], [7, 7, 7, 7, 1, 1, 7], [6, 6, 8, 7, 7, 7, 7], [7, 6, 7, 7, 7, 7, 7]] </grid>
+2025-10-22 23:41:43,428 - INFO - 样本 16 (Trial 3): ACC = 0.0
+2025-10-22 23:41:43,428 - INFO - Trial 3 平均准确率: 0.3500
+2025-10-22 23:41:43,428 - INFO - 开始第 4/5 次评估
+2025-10-22 23:41:43,528 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,529 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,542 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,542 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,542 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,546 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,546 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,548 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,550 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,550 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,554 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,563 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,564 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,565 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,575 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,576 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,582 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,586 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,606 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:43,728 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:45,094 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[2, 3]] </grid>
+2025-10-22 23:41:45,094 - INFO - 样本 11 (Trial 4): ACC = 0.0
+2025-10-22 23:41:45,512 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[2, 2, 2], [0, 2, 2], [2, 0, 2]] </grid>
+2025-10-22 23:41:45,512 - INFO - 样本 7 (Trial 4): ACC = 0.0
+2025-10-22 23:41:45,702 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 2, 0], [2, 0, 0], [0, 0, 0]] </grid>
+2025-10-22 23:41:45,702 - INFO - 样本 6 (Trial 4): ACC = 0.0
+2025-10-22 23:41:45,725 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 3, 2], [3, 3, 2], [2, 2, 3]] </grid>
+2025-10-22 23:41:45,725 - INFO - 样本 5 (Trial 4): ACC = 0.0
+2025-10-22 23:41:45,809 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[4, 0, 4], [0, 0, 4], [4, 4, 0]] </grid>
+2025-10-22 23:41:45,809 - INFO - 样本 12 (Trial 4): ACC = 1.0
+2025-10-22 23:41:45,898 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 3, 4], [7, 0, 1], [7, 0, 1]] </grid>
+2025-10-22 23:41:45,898 - INFO - 样本 14 (Trial 4): ACC = 1.0
+2025-10-22 23:41:47,111 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 5, 0, 5], [5, 5, 1, 5, 1]] </grid>
+2025-10-22 23:41:47,112 - INFO - 样本 13 (Trial 4): ACC = 1.0
+2025-10-22 23:41:47,168 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[4, 4, 9, 9], [4, 4, 4, 4], [4, 4, 9, 9], [4, 4, 9, 9], [4, 4, 4, 4], [4, 4, 9, 9]] </grid>
+2025-10-22 23:41:47,169 - INFO - 样本 8 (Trial 4): ACC = 1.0
+2025-10-22 23:41:47,207 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[1, 8, 3, 2], [1, 8, 3, 0], [1, 8, 0, 0], [1, 8, 0, 0], [1, 0, 0, 0], [1, 0, 0, 0]] </grid>
+2025-10-22 23:41:47,208 - INFO - 样本 19 (Trial 4): ACC = 0.0
+2025-10-22 23:41:47,221 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 2, 0, 4, 0], [5, 2, 6, 4, 3]] </grid>
+2025-10-22 23:41:47,221 - INFO - 样本 3 (Trial 4): ACC = 0.0
+2025-10-22 23:41:47,335 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[8, 7, 7, 7, 8], [2, 9, 7, 9, 9], [7, 7, 7, 7, 7], [9, 4, 7, 4, 9], [4, 2, 7, 2, 8]] </grid>
+2025-10-22 23:41:47,336 - INFO - 样本 9 (Trial 4): ACC = 0.0
+2025-10-22 23:41:47,451 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid>[[1, 1, 1], [0, 2, 0], [0, 2, 0], [1, 1, 1], [0, 2, 0], [0, 2, 0], [1, 1, 1], [0, 2, 0], [0, 2, 0]]</grid>
+2025-10-22 23:41:47,451 - INFO - 样本 1 (Trial 4): ACC = 0.0
+2025-10-22 23:41:48,164 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 0, 0, 3], [0, 3, 3, 0], [3, 0, 0, 3], [3, 0, 0, 3], [0, 3, 3, 0], [3, 0, 0, 3], [3, 0, 0, 3], [0, 3, 3, 0], [3, 0, 0, 3]] </grid>
+2025-10-22 23:41:48,164 - INFO - 样本 17 (Trial 4): ACC = 0.0
+2025-10-22 23:41:48,364 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[1, 1, 0, 0, 1, 1], [0, 3, 2, 2, 3, 0], [3, 3, 0, 0, 3, 3], [3, 3, 0, 0, 3, 3], [0, 3, 2, 2, 3, 0], [1, 1, 0, 0, 1, 1]] </grid>
+2025-10-22 23:41:48,364 - INFO - 样本 4 (Trial 4): ACC = 1.0
+2025-10-22 23:41:48,382 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[2, 5, 0, 0, 2, 2], [2, 5, 1, 1, 5, 5], [3, 1, 1, 1, 1, 3], [3, 1, 1, 1, 1, 3], [5, 5, 1, 1, 5, 2], [2, 2, 0, 0, 5, 2]] </grid>
+2025-10-22 23:41:48,382 - INFO - 样本 10 (Trial 4): ACC = 0.0
+2025-10-22 23:41:48,383 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[5, 0, 3, 0, 2, 2], [0, 5, 3, 0, 0, 0], [0, 0, 5, 0, 8, 6], [0, 0, 0, 5, 8, 0], [0, 0, 0, 0, 5, 0], [0, 0, 0, 0, 0, 5]] </grid>
+2025-10-22 23:41:48,383 - INFO - 样本 15 (Trial 4): ACC = 1.0
+2025-10-22 23:41:48,391 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 8, 0, 0], [0, 0, 0, 8, 0, 0], [0, 0, 0, 8, 0, 0], [2, 2, 2, 4, 2, 2], [0, 0, 0, 8, 0, 0], [0, 0, 0, 8, 0, 0]] </grid>
+2025-10-22 23:41:48,391 - INFO - 样本 0 (Trial 4): ACC = 0.0
+2025-10-22 23:41:48,394 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 1, 2, 0, 0], [0, 0, 2, 1, 0, 0], [1, 2, 1, 2, 1, 2], [2, 1, 2, 1, 2, 1]] </grid>
+2025-10-22 23:41:48,395 - INFO - 样本 18 (Trial 4): ACC = 1.0
+2025-10-22 23:41:48,407 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 3, 0, 0, 0], [0, 0, 0, 3, 0, 0], [0, 4, 9, 0, 3, 0], [0, 0, 4, 9, 0, 3], [0, 0, 0, 4, 9, 0], [0, 0, 0, 0, 4, 9]] </grid>
+2025-10-22 23:41:48,408 - INFO - 样本 2 (Trial 4): ACC = 1.0
+2025-10-22 23:41:49,585 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[4, 7, 6, 7, 7, 7, 5], [7, 7, 7, 7, 7, 7, 7], [7, 7, 6, 7, 7, 7, 7], [7, 7, 7, 7, 1, 1, 7], [7, 7, 7, 7, 1, 1, 7], [7, 7, 8, 7, 7, 7, 7], [7, 6, 7, 7, 7, 7, 7]] </grid>
+2025-10-22 23:41:49,585 - INFO - 样本 16 (Trial 4): ACC = 0.0
+2025-10-22 23:41:49,585 - INFO - Trial 4 平均准确率: 0.4000
+2025-10-22 23:41:49,586 - INFO - 开始第 5/5 次评估
+2025-10-22 23:41:49,684 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,685 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,715 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,715 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,716 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,723 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,724 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,724 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,725 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,725 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,725 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,725 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,725 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,725 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,726 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,726 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,728 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,742 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,748 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:49,786 - INFO - HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2025-10-22 23:41:51,428 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[2, 3], [2, 3]] </grid>
+2025-10-22 23:41:51,428 - INFO - 样本 11 (Trial 5): ACC = 0.0
+2025-10-22 23:41:51,534 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[2, 2, 2], [0, 2, 2], [2, 0, 2]] </grid>
+2025-10-22 23:41:51,534 - INFO - 样本 7 (Trial 5): ACC = 0.0
+2025-10-22 23:41:51,850 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 3, 2], [3, 3, 2], [2, 2, 3]] </grid>
+2025-10-22 23:41:51,850 - INFO - 样本 5 (Trial 5): ACC = 0.0
+2025-10-22 23:41:51,924 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[4, 0, 4], [0, 0, 4], [4, 4, 0]] </grid>
+2025-10-22 23:41:51,924 - INFO - 样本 12 (Trial 5): ACC = 1.0
+2025-10-22 23:41:51,931 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 2, 0], [0, 0, 0], [0, 0, 2]] </grid>
+2025-10-22 23:41:51,931 - INFO - 样本 6 (Trial 5): ACC = 0.0
+2025-10-22 23:41:51,932 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 3, 4], [7, 0, 1], [7, 0, 1]] </grid>
+2025-10-22 23:41:51,932 - INFO - 样本 14 (Trial 5): ACC = 1.0
+2025-10-22 23:41:53,377 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[4, 4, 9, 9], [4, 4, 4, 4], [4, 4, 9, 9], [4, 4, 9, 9], [4, 4, 4, 4], [4, 4, 9, 9]] </grid>
+2025-10-22 23:41:53,377 - INFO - 样本 8 (Trial 5): ACC = 1.0
+2025-10-22 23:41:53,380 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[1, 8, 3, 2], [1, 8, 3, 0], [1, 8, 0, 0], [1, 8, 0, 0], [1, 0, 0, 0], [1, 0, 0, 0]] </grid>
+2025-10-22 23:41:53,380 - INFO - 样本 19 (Trial 5): ACC = 0.0
+2025-10-22 23:41:53,415 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 5, 0, 5], [5, 5, 1, 5, 1]] </grid>
+2025-10-22 23:41:53,416 - INFO - 样本 13 (Trial 5): ACC = 1.0
+2025-10-22 23:41:53,445 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[8, 7, 7, 7, 8], [2, 4, 7, 4, 9], [7, 7, 7, 7, 7], [9, 4, 7, 4, 9], [4, 2, 7, 2, 8]] </grid>
+2025-10-22 23:41:53,445 - INFO - 样本 9 (Trial 5): ACC = 0.0
+2025-10-22 23:41:53,574 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 2, 0, 0, 0], [0, 2, 0, 4, 0], [5, 2, 6, 4, 3]] </grid>
+2025-10-22 23:41:53,574 - INFO - 样本 3 (Trial 5): ACC = 0.0
+2025-10-22 23:41:53,654 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid>[[1, 2, 1], [0, 2, 0], [0, 2, 0], [1, 2, 1], [0, 2, 0], [0, 2, 0], [1, 2, 1], [0, 2, 0], [0, 2, 0]]</grid>
+2025-10-22 23:41:53,654 - INFO - 样本 1 (Trial 5): ACC = 0.0
+2025-10-22 23:41:54,496 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[1, 1, 0, 0, 1, 1], [0, 3, 2, 2, 3, 0], [3, 3, 0, 0, 3, 3], [3, 3, 0, 0, 3, 3], [0, 3, 2, 2, 3, 0], [1, 1, 0, 0, 1, 1]] </grid>
+2025-10-22 23:41:54,496 - INFO - 样本 4 (Trial 5): ACC = 1.0
+2025-10-22 23:41:54,497 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 3, 0, 0, 0], [0, 0, 0, 3, 0, 0], [0, 4, 9, 0, 3, 0], [0, 0, 4, 9, 0, 3], [0, 0, 0, 4, 9, 0], [0, 0, 0, 0, 4, 9]] </grid>
+2025-10-22 23:41:54,498 - INFO - 样本 2 (Trial 5): ACC = 1.0
+2025-10-22 23:41:54,527 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[3, 0, 0, 3], [0, 3, 3, 0], [3, 0, 0, 3], [3, 0, 0, 3], [0, 3, 3, 0], [3, 0, 0, 3], [3, 0, 0, 3], [0, 3, 3, 0], [3, 0, 0, 3]] </grid>
+2025-10-22 23:41:54,527 - INFO - 样本 17 (Trial 5): ACC = 0.0
+2025-10-22 23:41:54,566 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[2, 5, 0, 0, 2, 2], [2, 5, 1, 1, 5, 5], [3, 1, 1, 1, 1, 3], [3, 1, 1, 1, 1, 3], [5, 5, 1, 1, 5, 2], [2, 2, 0, 0, 5, 2]] </grid>
+2025-10-22 23:41:54,567 - INFO - 样本 10 (Trial 5): ACC = 0.0
+2025-10-22 23:41:54,685 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid>[[0, 0, 0, 8, 0, 0], [0, 0, 0, 8, 0, 0], [0, 0, 0, 8, 0, 0], [2, 2, 2, 4, 2, 2], [0, 0, 0, 8, 0, 0], [0, 0, 0, 8, 0, 0]]</grid>
+2025-10-22 23:41:54,686 - INFO - 样本 0 (Trial 5): ACC = 0.0
+2025-10-22 23:41:54,687 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 1, 2, 0, 0], [0, 0, 2, 1, 0, 0], [1, 2, 1, 2, 1, 2], [2, 1, 2, 1, 2, 1]] </grid>
+2025-10-22 23:41:54,687 - INFO - 样本 18 (Trial 5): ACC = 1.0
+2025-10-22 23:41:54,748 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[5, 0, 3, 0, 2, 2], [0, 5, 3, 0, 0, 0], [0, 0, 5, 0, 8, 6], [0, 0, 0, 5, 8, 0], [0, 0, 0, 0, 5, 0], [0, 0, 0, 0, 0, 5]] </grid>
+2025-10-22 23:41:54,749 - INFO - 样本 15 (Trial 5): ACC = 1.0
+2025-10-22 23:41:55,734 - INFO - DeepSeek API 异步请求 - 模型输出:
+<grid> [[4, 7, 6, 7, 7, 7, 5], [6, 6, 6, 7, 7, 7, 7], [7, 7, 6, 7, 7, 7, 7], [7, 7, 7, 7, 6, 6, 7], [7, 7, 7, 7, 6, 6, 7], [6, 6, 6, 7, 7, 7, 7], [7, 6, 7, 7, 7, 7, 7]] </grid>
+2025-10-22 23:41:55,735 - INFO - 样本 16 (Trial 5): ACC = 0.0
+2025-10-22 23:41:55,736 - INFO - Trial 5 平均准确率: 0.4000
+2025-10-22 23:41:55,736 - INFO - 总体平均准确率: 0.3900
+2025-10-22 23:41:55,738 - INFO - 详细结果已保存至: results_arc\arc_eval_20251022_234155.json
+2025-10-22 23:41:55,739 - INFO - 样本逐次准确率 CSV 已保存至: results_arc\sample_accuracy.csv
+2025-10-22 23:41:55,743 - INFO - ARC 评估完成
