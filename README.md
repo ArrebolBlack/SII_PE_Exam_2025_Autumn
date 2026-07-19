@@ -21,4 +21,10 @@
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ArrebolBlack/SII_PE_Exam_2025_Autumn&type=Date)](https://star-history.com/#ArrebolBlack/SII_PE_Exam_2025_Autumn&Date)
+<a href="https://www.star-history.com/?type=date&repos=ArrebolBlack%2FSII_PE_Exam_2025_Autumn">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ArrebolBlack/SII_PE_Exam_2025_Autumn&type=date&theme=dark&legend=top-left&sealed_token=8eYDvXooOM5K85HcNs94wVo5Gn7M34p9j3Zv9WwLWBHHzNA7fwoIjF4c-UDghOagkhMUe0XS2oSYdQ3Ts5VhiJgDZBwy3TcJawZjFMgI80Jm8jZQbl671w" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ArrebolBlack/SII_PE_Exam_2025_Autumn&type=date&legend=top-left&sealed_token=8eYDvXooOM5K85HcNs94wVo5Gn7M34p9j3Zv9WwLWBHHzNA7fwoIjF4c-UDghOagkhMUe0XS2oSYdQ3Ts5VhiJgDZBwy3TcJawZjFMgI80Jm8jZQbl671w" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ArrebolBlack/SII_PE_Exam_2025_Autumn&type=date&legend=top-left&sealed_token=8eYDvXooOM5K85HcNs94wVo5Gn7M34p9j3Zv9WwLWBHHzNA7fwoIjF4c-UDghOagkhMUe0XS2oSYdQ3Ts5VhiJgDZBwy3TcJawZjFMgI80Jm8jZQbl671w" />
+ </picture>
+</a>
